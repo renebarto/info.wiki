@@ -1,6 +1,6 @@
 Links:
 
-1. Linux related
-2. Multimedia related
-3. Coding related
+1. [Linux related](linux)
+2. [Multimedia related](multimedia)
+3. [Coding related](coding)
 
